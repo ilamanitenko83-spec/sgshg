@@ -1,0 +1,12 @@
+{"vertex":"myvisuals:sky","fragment":"myvisuals:sky","attributes":["Position","UV0"],"samplers":[],
+"uniforms":[{"name":"ModelViewMat","type":"matrix4x4","count":16,"values":[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]},
+{"name":"ProjMat","type":"matrix4x4","count":16,"values":[1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]},
+{"name":"SkyRight","type":"float","count":3,"values":[1,0,0]},
+{"name":"SkyUp","type":"float","count":3,"values":[0,1,0]},
+{"name":"SkyLook","type":"float","count":3,"values":[0,0,-1]},
+{"name":"ColorA","type":"float","count":3,"values":[1,0.2,0.3]},
+{"name":"ColorB","type":"float","count":3,"values":[1,0.5,0.4]},
+{"name":"Time","type":"float","count":1,"values":[0]},
+{"name":"Mode","type":"float","count":1,"values":[0]},
+{"name":"Detail","type":"float","count":1,"values":[1]},
+{"name":"Alpha","type":"float","count":1,"values":[1]}]}

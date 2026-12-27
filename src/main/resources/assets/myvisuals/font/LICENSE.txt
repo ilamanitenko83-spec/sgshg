@@ -1,0 +1,7 @@
+swino_latin.ttf: subset of Caladea Bold Italic, Copyright (c) 2012 Huerta Tipografia.
+Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Changes: reduced character set, wider letter spacing, renamed.
+
+swino_cyrillic.ttf: Cyrillic subset of a bold italic instance of a font by The Lora Project Authors, Copyright 2011
+(https://github.com/cyrealtype/Lora-Cyrillic). Renamed as the license requires.
+Licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
